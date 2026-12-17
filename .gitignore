@@ -1,0 +1,41 @@
+# Secrets & environment variables
+.env
+.env.*
+*.pem
+*.key
+*credentials*.json
+
+# Large derived data & raw omics binaries
+02_derived_data/
+*.rds
+*.RData
+*.rda
+*.h5ad
+*.h5
+*.fastq*
+*.bam
+
+# Unpublished manuscript artifacts, figure renders, working Excel dumps & internal notes
+05_haematologica_submission/
+03_figures/
+04_tables/*.xlsx
+00_docs/00_MDS_Sweet_Research_Plan.md
+00_docs/01_MDS_Sweet_Full_Results_Report.md
+00_docs/02_Phase7_*
+HANDOVER_ANTIGRAVITY.md
+.licenses/
+
+# OS & Office temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
+~$*
+
+# Python / R caches
+__pycache__/
+*.pyc
+.venv/
+.Rhistory
+.Rproj.user/

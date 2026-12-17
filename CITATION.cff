@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or dataset, please cite it as below."
+title: "Cross-organ multi-omics defines a Sweet-like inflammatory endotype in myelodysplastic syndromes driving transfusion dependence and azacitidine resistance"
+version: "v1.0.0"
+date-released: 2026-12-17
+license: MIT
+repository-code: "https://github.com/shuragc/MDS-Sweet-CrossOrgan-MultiOmics"
+authors:
+  - family-names: "Guo"
+    given-names: "Chao"
+    affiliation: "Department of Hematology, China-Japan Friendship Hospital"
+    orcid: "https://orcid.org/0000-0003-3729-4594"
+  - family-names: "Gao"
+    given-names: "Ya-yue"
+    affiliation: "Department of Hematology, China-Japan Friendship Hospital"
+  - family-names: "Li"
+    given-names: "Zhen-ling"
+    affiliation: "Department of Hematology, China-Japan Friendship Hospital"
